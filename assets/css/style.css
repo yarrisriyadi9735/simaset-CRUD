@@ -1,0 +1,8 @@
+.table td { overflow-wrap: break-word; }
+@media (max-width: 575.98px) {
+    .stack thead { display: none; }
+    .stack, .stack tbody, .stack tr, .stack td { display: block; width: 100%; }
+    .stack tr { border-bottom: 2px solid #dbe7fb; padding: .5rem 0; }
+    .stack td { border: 0; padding: .2rem 0; text-align: left !important; overflow-wrap: anywhere; }
+    .stack td[data-label]::before { content: attr(data-label) ": "; font-weight: 600; }
+}
